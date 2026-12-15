@@ -1,4 +1,4 @@
-# provider-dq-rules
+# provider-data-governance
 
 How I check provider data quality, as code you can run.
 
