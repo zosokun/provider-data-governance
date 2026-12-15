@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+results*.json
+/review.md
+/review.json
